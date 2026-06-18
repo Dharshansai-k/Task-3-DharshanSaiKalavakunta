@@ -1,68 +1,140 @@
-# 🤖 AI Recommendation Logic - Project 3
+# 🤖 AI Recommendation System using TF-IDF and Cosine Similarity
 
-## Overview
+## 📌 Overview
 
-This project was developed as part of the Decode Labs Artificial Intelligence Internship.
+This project was developed as part of the **Artificial Intelligence Internship at Decode Labs**.
 
-The goal is to build a simple recommendation system that suggests suitable technology career paths based on a user's skills and interests.
+The goal is to build a recommendation system that suggests suitable technology career paths based on a user's skills and interests. The system uses **TF-IDF Vectorization** and **Cosine Similarity** to find the most relevant career recommendations.
 
-## Objective
+---
 
-Create a recommendation engine that:
+## 🎯 Objective
 
-* Accepts user skills as input
-* Matches skills with predefined job-role requirements
-* Calculates similarity scores
-* Displays the Top 3 recommendations
+* Accept user skills as input.
+* Convert skills into numerical representations using TF-IDF.
+* Calculate similarity between user skills and predefined job-role skill sets.
+* Recommend the Top 3 most suitable career paths.
 
-## Technologies Used
+---
+
+## 🛠 Technologies Used
 
 * Python
 * Pandas
+* Scikit-Learn
 
-## Workflow
+  * TfidfVectorizer
+  * Cosine Similarity
 
-### Input
+---
 
-User enters skills such as:
+## 📂 Dataset
 
-Python, SQL, Machine Learning
+The system contains predefined technology roles and their required skills:
 
-### Processing
+* Data Scientist
+* Machine Learning Engineer
+* AI Engineer
+* Data Analyst
+* Backend Developer
+* DevOps Engineer
+* Cloud Engineer
 
-The system compares user skills against the skills required for each role.
+---
 
-### Output
+## 🔄 Workflow
 
-The system ranks job roles according to similarity and displays the top recommendations.
+### 1. User Input
 
-## Example Output
+The user enters skills such as:
 
-Top Recommendations:
+```text
+Python, Machine Learning, SQL
+```
 
-1. Data Scientist - Match Score: 75%
-2. Machine Learning Engineer - Match Score: 50%
-3. Data Analyst - Match Score: 50%
+### 2. TF-IDF Vectorization
 
-## Skills Demonstrated
+Converts textual skills into numerical feature vectors.
 
-* Recommendation Systems
-* Pattern Matching
-* Similarity Logic
-* Data Processing
-* Python Programming
+### 3. Cosine Similarity
 
-## Project Structure
+Measures similarity between user skills and job-role skill sets.
 
-Project3_AI_Recommendation/
+### 4. Ranking
+
+Roles are ranked according to similarity scores.
+
+### 5. Recommendation
+
+The system displays the Top 3 matching career recommendations.
+
+---
+
+## 📊 Example Output
+
+```text
+Top 3 Recommendations
+
+Data Scientist --> Match Score: 82.34%
+AI Engineer --> Match Score: 74.52%
+Machine Learning Engineer --> Match Score: 71.18%
+```
+
+---
+
+## 🚀 Features
+
+* Interactive user input
+* Career recommendation engine
+* TF-IDF based text vectorization
+* Cosine Similarity scoring
+* Top 3 recommendation ranking
+* Easy to extend with additional roles and skills
+
+---
+
+## 📁 Project Structure
+
+```text
+Decodelabs_Project3/
 │
-├── project3.py
+├── Project3.ipynb
 ├── README.md
 └── screenshots/
+    ├── input.jpeg
+    ├── recommendations.jpeg
+    └── output.jpeg
+```
 
-## Author
+---
 
-Dharshan Sai Kalavakunta
+## 📈 Concepts Learned
+
+* Recommendation Systems
+* Natural Language Processing (NLP)
+* TF-IDF Vectorization
+* Cosine Similarity
+* Information Retrieval
+* Pattern Matching
+
+---
+
+## 🎓 Learning Outcome
+
+Through this project, I learned how recommendation systems work by transforming textual skill data into numerical vectors and identifying similar career paths using cosine similarity.
+
+---
+
+## 👨‍💻 Author
+
+**Dharshan Sai Kalavakunta**
 
 Artificial Intelligence Intern
 Decode Labs
+
+---
+
+## 📜 Internship Project
+
+Project 3 – AI Recommendation Logic
+Decode Labs Artificial Intelligence Internship Program
